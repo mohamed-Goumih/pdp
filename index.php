@@ -28,7 +28,7 @@ $stmt->execute();
 <form action="search.php" method="get">
   <select name="ID" >
     <?php 
-    $sql="SELECT DISTINCT PRENOM FROM carnet ORDER BY PRENOM";
+    $sql="SELECT ID, PRENOM FROM carnet ORDER BY PRENOM";
     foreach($connexion->query($sql) as $row){
         echo "<option value='".$row['ID']."'>".$row['PRENOM']."</option>";
     }
