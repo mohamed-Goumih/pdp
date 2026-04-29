@@ -1,0 +1,15 @@
+table,tr,th{
+    border: 1px solid grey;
+    border-collapse: collapse;
+    margin: 0 auto;
+    text-align: center;
+}
+tr:first-child{
+    background-color: lightgrey;
+}
+tr:nth-child(2n){
+    background-color: lightblue;
+}
+tr:nth-child(2n+3){
+    background-color: lightyellow;
+}
